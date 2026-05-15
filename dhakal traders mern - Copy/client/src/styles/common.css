@@ -1,0 +1,7 @@
+/* SECTION COMMON */
+section{padding:104px 5%;position:relative}
+.section-label{font-family:var(--font-en-head);font-size:.64rem;letter-spacing:5px;text-transform:uppercase;color:var(--red);margin-bottom:.5rem;display:block}
+.section-title{font-family:var(--font-ne);font-size:clamp(1.6rem,3.5vw,2.5rem);color:var(--navy);margin-bottom:.4rem}
+.section-subtitle{font-family:var(--font-en-head);font-size:.72rem;letter-spacing:2px;color:var(--gray);margin-bottom:.6rem}
+.section-line{width:70px;height:3px;border-radius:3px;margin-bottom:2.5rem;background:linear-gradient(90deg,var(--red),var(--navy))}
+

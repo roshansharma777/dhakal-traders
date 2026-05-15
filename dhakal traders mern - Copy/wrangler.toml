@@ -1,0 +1,8 @@
+name = "dhakal-api"
+main = "src/index.js"
+compatibility_date = "2024-05-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "dhakaltraders"
+database_id = "13dfcceb-31a2-4c68-a040-c1dbf1f34d4c"

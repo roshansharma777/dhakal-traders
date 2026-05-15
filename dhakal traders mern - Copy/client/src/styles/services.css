@@ -1,0 +1,64 @@
+/* ============================================================
+   SERVICES — White Section, 4-col card grid with border accents
+   ============================================================ */
+
+#services { background: #ffffff; }
+.services-section-inner { position: relative; }
+.services-wrap { max-width: 1140px; margin: 0 auto; }
+
+/* 4-column auto grid */
+.services-grid-new {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.4rem;
+}
+
+/* Service card */
+.svc-card {
+  position: relative; overflow: hidden;
+  padding: 2rem 1.5rem 1.8rem;
+  border-radius: 16px;
+  background: var(--white);
+  border: 1.5px solid rgba(0,0,0,.07);
+  box-shadow: 0 2px 16px rgba(0,29,84,.06);
+  transition: transform .35s cubic-bezier(.4,0,.2,1), box-shadow .35s ease;
+  display: flex; flex-direction: column; gap: .7rem;
+}
+.svc-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0,29,84,.14);
+}
+
+/* Animated left border */
+.svc-card-border {
+  position: absolute; left: 0; top: 0; bottom: 0;
+  width: 4px;
+  background: var(--svc-accent, #c8102e);
+  border-radius: 16px 0 0 16px;
+  transform-origin: top;
+  transform: scaleY(.4);
+  transition: transform .4s cubic-bezier(.4,0,.2,1);
+}
+.svc-card:hover .svc-card-border { transform: scaleY(1); }
+
+.svc-card-icon  { font-size: 2.2rem; }
+.svc-card-title {
+  font-family: var(--font-ne); font-size: 1rem; font-weight: 700;
+  color: var(--navy); line-height: 1.4;
+}
+.svc-card-desc  {
+  font-family: var(--font-ne); font-size: .87rem;
+  color: var(--gray); line-height: 1.75;
+}
+
+/* Last card spans 2 columns if it's alone in a row */
+.svc-card--wide { grid-column: span 2; }
+
+@media (max-width: 1000px) {
+  .services-grid-new { grid-template-columns: repeat(2, 1fr); }
+  .svc-card--wide    { grid-column: span 2; }
+}
+@media (max-width: 580px) {
+  .services-grid-new { grid-template-columns: 1fr; }
+  .svc-card--wide    { grid-column: span 1; }
+}
